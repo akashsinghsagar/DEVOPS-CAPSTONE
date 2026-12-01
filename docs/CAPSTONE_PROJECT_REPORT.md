@@ -4,9 +4,9 @@
 
 **Course:** B.Tech Computer Science & Engineering (Final Year)  
 **Academic Year:** 2023-2027
-**Student Name:** Lokesh Deshwal  
-**Roll-NO:** 2401421062
-**GitHub Repository Link:** [https://github.com/lok-02498/Devops_Capstone_Project](https://github.com/lok-02498/Devops_Capstone_Project)  
+**Student Name:** AKASH SINGH SAGAR  
+**Roll-NO:** 2301420056
+**GitHub Repository Link:** https://github.com/akashsinghsagar/DEVOPS-CAPSTONE  
 
 ---
 
